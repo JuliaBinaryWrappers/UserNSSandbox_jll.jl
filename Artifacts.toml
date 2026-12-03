@@ -1,362 +1,362 @@
 [[UserNSSandbox]]
 arch = "aarch64"
-git-tree-sha1 = "1273b7b0d345d66f66faafcd731cd907c3618830"
+git-tree-sha1 = "2e40ebe7e0281d098f776ff54f7ecea3deb589f3"
 libc = "glibc"
 os = "linux"
 
     [[UserNSSandbox.download]]
-    sha256 = "e1ee2ba93a9cce2c9f0bc798773cae6e974204393045ab7116912d7552aa5ac8"
-    url = "https://github.com/JuliaBinaryWrappers/UserNSSandbox_jll.jl/releases/download/UserNSSandbox-v2026.11.7/UserNSSandbox.v2026.11.7.aarch64-linux-gnu.tar.gz"
+    sha256 = "2a1019f5747e8b9a8046f2316440b7c6592df7143d962bec2b7c82226ccea9d6"
+    url = "https://github.com/JuliaBinaryWrappers/UserNSSandbox_jll.jl/releases/download/UserNSSandbox-v2026.12.0/UserNSSandbox.v2026.12.0.aarch64-linux-gnu.tar.gz"
 [[UserNSSandbox]]
 arch = "aarch64"
-git-tree-sha1 = "5505c041f92c708611d044dce435202da6c0fa53"
+git-tree-sha1 = "f6404d6717ee5e1f25e8f7dce015d80291e8c9f2"
 libc = "musl"
 os = "linux"
 
     [[UserNSSandbox.download]]
-    sha256 = "c041d322a095bb84a6ef096a693e090441e72236cfba2583553452e54ec16db3"
-    url = "https://github.com/JuliaBinaryWrappers/UserNSSandbox_jll.jl/releases/download/UserNSSandbox-v2026.11.7/UserNSSandbox.v2026.11.7.aarch64-linux-musl.tar.gz"
+    sha256 = "04f70a17df59b8dcca52ce430ff64982032baca4a141d01d8dbcbc2b0e1499f8"
+    url = "https://github.com/JuliaBinaryWrappers/UserNSSandbox_jll.jl/releases/download/UserNSSandbox-v2026.12.0/UserNSSandbox.v2026.12.0.aarch64-linux-musl.tar.gz"
 [[UserNSSandbox]]
 arch = "armv6l"
 call_abi = "eabihf"
-git-tree-sha1 = "3303217125b21065a1a27769a303d14d44dcb439"
+git-tree-sha1 = "16f3b127757fe4a5589097781803ff1527ad94da"
 libc = "glibc"
 os = "linux"
 
     [[UserNSSandbox.download]]
-    sha256 = "1adb920234583e6fb89659487df560112c4281f1ec762586e98967bf4a6467ba"
-    url = "https://github.com/JuliaBinaryWrappers/UserNSSandbox_jll.jl/releases/download/UserNSSandbox-v2026.11.7/UserNSSandbox.v2026.11.7.armv6l-linux-gnueabihf.tar.gz"
+    sha256 = "973d6468b4b9b4c54a3591b66604280b698928628064e8b017dbbb36ca7669dc"
+    url = "https://github.com/JuliaBinaryWrappers/UserNSSandbox_jll.jl/releases/download/UserNSSandbox-v2026.12.0/UserNSSandbox.v2026.12.0.armv6l-linux-gnueabihf.tar.gz"
 [[UserNSSandbox]]
 arch = "armv6l"
 call_abi = "eabihf"
-git-tree-sha1 = "6376cc7676b252feafbb71de656fc821495e0830"
+git-tree-sha1 = "3dbfdb6320cb37e16c5da585f2332bd877c13881"
 libc = "musl"
 os = "linux"
 
     [[UserNSSandbox.download]]
-    sha256 = "db6ec791856ef6198d7f0e77414bf2a216eb435d673e87ae552edfd286c72eb5"
-    url = "https://github.com/JuliaBinaryWrappers/UserNSSandbox_jll.jl/releases/download/UserNSSandbox-v2026.11.7/UserNSSandbox.v2026.11.7.armv6l-linux-musleabihf.tar.gz"
+    sha256 = "64e42bc1466a94b49ef5ae152c9b2c8af488ad2ff1a5946c15b2c0bf1ff8d9c5"
+    url = "https://github.com/JuliaBinaryWrappers/UserNSSandbox_jll.jl/releases/download/UserNSSandbox-v2026.12.0/UserNSSandbox.v2026.12.0.armv6l-linux-musleabihf.tar.gz"
 [[UserNSSandbox]]
 arch = "armv7l"
 call_abi = "eabihf"
-git-tree-sha1 = "ce293b2ca847ed6244fd8014092122b54ed247a2"
+git-tree-sha1 = "df29b93c34085d721693d6bd1aa420e675998ea1"
 libc = "glibc"
 os = "linux"
 
     [[UserNSSandbox.download]]
-    sha256 = "8fc026f4ffa5d8d7a7892c6c13d0f6dcabbc70edbad181879b1dce197e5f6b6f"
-    url = "https://github.com/JuliaBinaryWrappers/UserNSSandbox_jll.jl/releases/download/UserNSSandbox-v2026.11.7/UserNSSandbox.v2026.11.7.armv7l-linux-gnueabihf.tar.gz"
+    sha256 = "f79de0a7ebc236e7434fa19fbfa1115ebe9807635a4526e247a43776dc1cab6b"
+    url = "https://github.com/JuliaBinaryWrappers/UserNSSandbox_jll.jl/releases/download/UserNSSandbox-v2026.12.0/UserNSSandbox.v2026.12.0.armv7l-linux-gnueabihf.tar.gz"
 [[UserNSSandbox]]
 arch = "armv7l"
 call_abi = "eabihf"
-git-tree-sha1 = "ea63b2fe5843223ba0a6cb7a5d849bde31953563"
+git-tree-sha1 = "53820f4ba4fa297ee6467a949b0694bd1a6c9018"
 libc = "musl"
 os = "linux"
 
     [[UserNSSandbox.download]]
-    sha256 = "c8a1996e5afec1103047552482554209a56f54299a8107d25ff54bb5e6b865fd"
-    url = "https://github.com/JuliaBinaryWrappers/UserNSSandbox_jll.jl/releases/download/UserNSSandbox-v2026.11.7/UserNSSandbox.v2026.11.7.armv7l-linux-musleabihf.tar.gz"
+    sha256 = "e00018b90cf77419991416e3fdd00206159109816ff99ca898e68f7b586a90fb"
+    url = "https://github.com/JuliaBinaryWrappers/UserNSSandbox_jll.jl/releases/download/UserNSSandbox-v2026.12.0/UserNSSandbox.v2026.12.0.armv7l-linux-musleabihf.tar.gz"
 [[UserNSSandbox]]
 arch = "i686"
-git-tree-sha1 = "9ff9455a04b533dc5ba6e7418d41f85ab10eacd0"
+git-tree-sha1 = "067440dd9988a43348c5879124becef9c5cb5a61"
 libc = "glibc"
 os = "linux"
 
     [[UserNSSandbox.download]]
-    sha256 = "c7f55334130985a687adb83cc45e7cffd0ec339613792ddd43636ae9bea2811a"
-    url = "https://github.com/JuliaBinaryWrappers/UserNSSandbox_jll.jl/releases/download/UserNSSandbox-v2026.11.7/UserNSSandbox.v2026.11.7.i686-linux-gnu.tar.gz"
+    sha256 = "fecf53ecc1464de8d3e53613cabe9a40e74a9b8e4af5c8a3b9a895295e046d13"
+    url = "https://github.com/JuliaBinaryWrappers/UserNSSandbox_jll.jl/releases/download/UserNSSandbox-v2026.12.0/UserNSSandbox.v2026.12.0.i686-linux-gnu.tar.gz"
 [[UserNSSandbox]]
 arch = "i686"
-git-tree-sha1 = "5557a6d77ec2764ea19d4dbde49beeaa4b2cee6a"
+git-tree-sha1 = "56b6b0dbdc6572cfd4b3e9f523b0ffac6e8fd28e"
 libc = "musl"
 os = "linux"
 
     [[UserNSSandbox.download]]
-    sha256 = "ab4f176de87f39333bcb48d127a69603ca55f6553947f2f3b2b2d6b9283d0575"
-    url = "https://github.com/JuliaBinaryWrappers/UserNSSandbox_jll.jl/releases/download/UserNSSandbox-v2026.11.7/UserNSSandbox.v2026.11.7.i686-linux-musl.tar.gz"
+    sha256 = "25f907d2e440f7b703f6f9a9f776863c19d02aa30742b99a25aa8284729baf6d"
+    url = "https://github.com/JuliaBinaryWrappers/UserNSSandbox_jll.jl/releases/download/UserNSSandbox-v2026.12.0/UserNSSandbox.v2026.12.0.i686-linux-musl.tar.gz"
 [[UserNSSandbox]]
 arch = "powerpc64le"
-git-tree-sha1 = "92a1c63d9d038bd6e212454a260a5386e8aacb55"
+git-tree-sha1 = "7a1a00a3895ceaee971fb3d3089291b4137935bb"
 libc = "glibc"
 os = "linux"
 
     [[UserNSSandbox.download]]
-    sha256 = "468e562b1bdcb1b84f423883a4b8e2e9b8ef4b3278a81c89970c138aa9e4f6b6"
-    url = "https://github.com/JuliaBinaryWrappers/UserNSSandbox_jll.jl/releases/download/UserNSSandbox-v2026.11.7/UserNSSandbox.v2026.11.7.powerpc64le-linux-gnu.tar.gz"
+    sha256 = "a42475134bec7529efc451d8b166062c1f2af304febb2decab7f6b771eb0d43d"
+    url = "https://github.com/JuliaBinaryWrappers/UserNSSandbox_jll.jl/releases/download/UserNSSandbox-v2026.12.0/UserNSSandbox.v2026.12.0.powerpc64le-linux-gnu.tar.gz"
 [[UserNSSandbox]]
 arch = "riscv64"
-git-tree-sha1 = "b8f67fa7097f743ae05c85a082b90ba4fd46f4e6"
+git-tree-sha1 = "9f616dffc3513fbd53cbe04dc146935e2489a25f"
 libc = "glibc"
 os = "linux"
 
     [[UserNSSandbox.download]]
-    sha256 = "18767cb78c24112d65c2811d1569aa49c7a38adcabfe1f938c9fe1ae712e0d5e"
-    url = "https://github.com/JuliaBinaryWrappers/UserNSSandbox_jll.jl/releases/download/UserNSSandbox-v2026.11.7/UserNSSandbox.v2026.11.7.riscv64-linux-gnu.tar.gz"
+    sha256 = "150ebb57a80a3695a2e80f81b0d96fd891414b196db0784e722939ef315caedd"
+    url = "https://github.com/JuliaBinaryWrappers/UserNSSandbox_jll.jl/releases/download/UserNSSandbox-v2026.12.0/UserNSSandbox.v2026.12.0.riscv64-linux-gnu.tar.gz"
 [[UserNSSandbox]]
 arch = "x86_64"
-git-tree-sha1 = "e7b2d1683e7aa928822ea9c02e89d17e5b4ab29c"
+git-tree-sha1 = "f97697a563b0c161d83c49c445bc85fa47879d61"
 libc = "glibc"
 os = "linux"
 
     [[UserNSSandbox.download]]
-    sha256 = "2ae71da03e707dce07893655224b62530369a762b486a22bc3d50466c257885c"
-    url = "https://github.com/JuliaBinaryWrappers/UserNSSandbox_jll.jl/releases/download/UserNSSandbox-v2026.11.7/UserNSSandbox.v2026.11.7.x86_64-linux-gnu.tar.gz"
+    sha256 = "e597001d85c605f1deb763507462afeb7dcfbd9b6ad43d0f4b71359b829dd07a"
+    url = "https://github.com/JuliaBinaryWrappers/UserNSSandbox_jll.jl/releases/download/UserNSSandbox-v2026.12.0/UserNSSandbox.v2026.12.0.x86_64-linux-gnu.tar.gz"
 [[UserNSSandbox]]
 arch = "x86_64"
-git-tree-sha1 = "2c3f09d2a52c39e4cd523d23b1a5492af5de10b6"
+git-tree-sha1 = "d328ac10bb11804005627b5b5e07a54644913371"
 libc = "musl"
 os = "linux"
 
     [[UserNSSandbox.download]]
-    sha256 = "6bff6b8603b4d8daf53f93b2d57743705aefed47b20f885ab8c27f17fa3ee2b0"
-    url = "https://github.com/JuliaBinaryWrappers/UserNSSandbox_jll.jl/releases/download/UserNSSandbox-v2026.11.7/UserNSSandbox.v2026.11.7.x86_64-linux-musl.tar.gz"
+    sha256 = "350929887a77ed472476a07d716792a76f79d0e6e8b1a2af92047b0257d715e2"
+    url = "https://github.com/JuliaBinaryWrappers/UserNSSandbox_jll.jl/releases/download/UserNSSandbox-v2026.12.0/UserNSSandbox.v2026.12.0.x86_64-linux-musl.tar.gz"
 
 [[UserNSSandbox-build_log]]
 arch = "aarch64"
-git-tree-sha1 = "a60f9c0a4acbedec8bcff1fb25fb855bb40a288c"
+git-tree-sha1 = "d81fc937a1f7fcbdbe41f044958a18af55f96eb5"
 lazy = true
 libc = "glibc"
 os = "linux"
 
     [[UserNSSandbox-build_log.download]]
-    sha256 = "e9157fc8fab6a5d3d0b9c23d90193f16f91f86560bfc693ea2e8b8f98c235e59"
-    url = "https://github.com/JuliaBinaryWrappers/UserNSSandbox_jll.jl/releases/download/UserNSSandbox-v2026.11.7/UserNSSandbox-build_log.v2026.11.7.aarch64-linux-gnu.tar.gz"
+    sha256 = "7c723a26135b6ed242c842f9b7697eb1ba4f9ed4984292c25b084608e7e0a711"
+    url = "https://github.com/JuliaBinaryWrappers/UserNSSandbox_jll.jl/releases/download/UserNSSandbox-v2026.12.0/UserNSSandbox-build_log.v2026.12.0.aarch64-linux-gnu.tar.gz"
 [[UserNSSandbox-build_log]]
 arch = "aarch64"
-git-tree-sha1 = "7f8cdecf61cfc762f7145f80cfaa5f43d10d96cc"
+git-tree-sha1 = "d308b841e947710f3a8bd242b16706db264617b3"
 lazy = true
 libc = "musl"
 os = "linux"
 
     [[UserNSSandbox-build_log.download]]
-    sha256 = "735cdedb60b8c688f34cc8fe82a1c612fefb5271aebff266baac080ede308db3"
-    url = "https://github.com/JuliaBinaryWrappers/UserNSSandbox_jll.jl/releases/download/UserNSSandbox-v2026.11.7/UserNSSandbox-build_log.v2026.11.7.aarch64-linux-musl.tar.gz"
+    sha256 = "fa8e19a2476553ca844f0280cb6a30c266012625a9ded8aac30a5761523d7854"
+    url = "https://github.com/JuliaBinaryWrappers/UserNSSandbox_jll.jl/releases/download/UserNSSandbox-v2026.12.0/UserNSSandbox-build_log.v2026.12.0.aarch64-linux-musl.tar.gz"
 [[UserNSSandbox-build_log]]
 arch = "armv6l"
 call_abi = "eabihf"
-git-tree-sha1 = "30d9009f3fe5f59ef86af18d4a3b0803a659bc72"
+git-tree-sha1 = "0599c6f457878970ee0168e6eb1c6e584edd1993"
 lazy = true
 libc = "glibc"
 os = "linux"
 
     [[UserNSSandbox-build_log.download]]
-    sha256 = "5c949fd6aab9648defbc0046b55d0c6a6da595c0eeffe23d3424058df49ebb6e"
-    url = "https://github.com/JuliaBinaryWrappers/UserNSSandbox_jll.jl/releases/download/UserNSSandbox-v2026.11.7/UserNSSandbox-build_log.v2026.11.7.armv6l-linux-gnueabihf.tar.gz"
+    sha256 = "21fc9401f6cae01f492b7e2494190bfb7b52bc5ce164fae8c49ee882d3695dbe"
+    url = "https://github.com/JuliaBinaryWrappers/UserNSSandbox_jll.jl/releases/download/UserNSSandbox-v2026.12.0/UserNSSandbox-build_log.v2026.12.0.armv6l-linux-gnueabihf.tar.gz"
 [[UserNSSandbox-build_log]]
 arch = "armv6l"
 call_abi = "eabihf"
-git-tree-sha1 = "c9c88f120d24549b02a8a64e20922009e90d8fc8"
+git-tree-sha1 = "214078647c1ad37cf84c6a22b6b81f006d80001d"
 lazy = true
 libc = "musl"
 os = "linux"
 
     [[UserNSSandbox-build_log.download]]
-    sha256 = "fe0ce6298bf253bae6b4585f6a206c67463fc9659bf06ca6e2ad573851658a66"
-    url = "https://github.com/JuliaBinaryWrappers/UserNSSandbox_jll.jl/releases/download/UserNSSandbox-v2026.11.7/UserNSSandbox-build_log.v2026.11.7.armv6l-linux-musleabihf.tar.gz"
+    sha256 = "a9ff319838c122e65207ef139e6f15e1e72e293d555303ecc17dd5f6670aa08d"
+    url = "https://github.com/JuliaBinaryWrappers/UserNSSandbox_jll.jl/releases/download/UserNSSandbox-v2026.12.0/UserNSSandbox-build_log.v2026.12.0.armv6l-linux-musleabihf.tar.gz"
 [[UserNSSandbox-build_log]]
 arch = "armv7l"
 call_abi = "eabihf"
-git-tree-sha1 = "2d136fc6c30ea002384a9dac15c8cd328a410193"
+git-tree-sha1 = "5ab5931146eb06f9390412d3c0db4d7200384021"
 lazy = true
 libc = "glibc"
 os = "linux"
 
     [[UserNSSandbox-build_log.download]]
-    sha256 = "77e03447229cd7120733af7c111b7592d0d3679a0d2a6602d43894f517e1f8eb"
-    url = "https://github.com/JuliaBinaryWrappers/UserNSSandbox_jll.jl/releases/download/UserNSSandbox-v2026.11.7/UserNSSandbox-build_log.v2026.11.7.armv7l-linux-gnueabihf.tar.gz"
+    sha256 = "27d487c3ed2a3a7817d6622f31af624704f6eea86feda482ceb9523e082b3176"
+    url = "https://github.com/JuliaBinaryWrappers/UserNSSandbox_jll.jl/releases/download/UserNSSandbox-v2026.12.0/UserNSSandbox-build_log.v2026.12.0.armv7l-linux-gnueabihf.tar.gz"
 [[UserNSSandbox-build_log]]
 arch = "armv7l"
 call_abi = "eabihf"
-git-tree-sha1 = "305d8a92541de2f39a437baeaf4505952e9aa29f"
+git-tree-sha1 = "500e625aaaeac65fe8c97f86b822c5442fbda79b"
 lazy = true
 libc = "musl"
 os = "linux"
 
     [[UserNSSandbox-build_log.download]]
-    sha256 = "6ad250112ed16a57ffc422104cda6ce8f25eb160f7846d1a41b574e056e7f2db"
-    url = "https://github.com/JuliaBinaryWrappers/UserNSSandbox_jll.jl/releases/download/UserNSSandbox-v2026.11.7/UserNSSandbox-build_log.v2026.11.7.armv7l-linux-musleabihf.tar.gz"
+    sha256 = "1ae272cb1ca315c92656950648b9b167a7ed3f3d759f3f425b1e67c723562e94"
+    url = "https://github.com/JuliaBinaryWrappers/UserNSSandbox_jll.jl/releases/download/UserNSSandbox-v2026.12.0/UserNSSandbox-build_log.v2026.12.0.armv7l-linux-musleabihf.tar.gz"
 [[UserNSSandbox-build_log]]
 arch = "i686"
-git-tree-sha1 = "a91fc03a2b3aae598bc5b772c9cbf63abe04720c"
+git-tree-sha1 = "2e673fdea3beed5e891798f99ab0c40dd036b9b7"
 lazy = true
 libc = "glibc"
 os = "linux"
 
     [[UserNSSandbox-build_log.download]]
-    sha256 = "82a22f843c5d1b09f0fdf039fe13f42aa3d97c8c21a9f5fd00f78bf70c53919c"
-    url = "https://github.com/JuliaBinaryWrappers/UserNSSandbox_jll.jl/releases/download/UserNSSandbox-v2026.11.7/UserNSSandbox-build_log.v2026.11.7.i686-linux-gnu.tar.gz"
+    sha256 = "32ddece9919aaf3e5d50bacced462326bb85388d121a14d50f007a730bf631e1"
+    url = "https://github.com/JuliaBinaryWrappers/UserNSSandbox_jll.jl/releases/download/UserNSSandbox-v2026.12.0/UserNSSandbox-build_log.v2026.12.0.i686-linux-gnu.tar.gz"
 [[UserNSSandbox-build_log]]
 arch = "i686"
-git-tree-sha1 = "46e7b2995b0f536e4f526962d646813d148c6b6b"
+git-tree-sha1 = "f49f1b57844d969141b82e1589de6229c4847468"
 lazy = true
 libc = "musl"
 os = "linux"
 
     [[UserNSSandbox-build_log.download]]
-    sha256 = "9f7be191f40634cd64b04dfbf2468261751a1a18bc9f37914e60a4fc60061889"
-    url = "https://github.com/JuliaBinaryWrappers/UserNSSandbox_jll.jl/releases/download/UserNSSandbox-v2026.11.7/UserNSSandbox-build_log.v2026.11.7.i686-linux-musl.tar.gz"
+    sha256 = "7feb3e0b353e42efef10c495e5b9a4bbb1bf44c5bf5c8aa5d665df136e5303cf"
+    url = "https://github.com/JuliaBinaryWrappers/UserNSSandbox_jll.jl/releases/download/UserNSSandbox-v2026.12.0/UserNSSandbox-build_log.v2026.12.0.i686-linux-musl.tar.gz"
 [[UserNSSandbox-build_log]]
 arch = "powerpc64le"
-git-tree-sha1 = "904ec6fc5cbd271213816ee626a8ce32be66e4ca"
+git-tree-sha1 = "37a89409562cb36af144b820aa0bf69143c1f1a2"
 lazy = true
 libc = "glibc"
 os = "linux"
 
     [[UserNSSandbox-build_log.download]]
-    sha256 = "5fe66d7a8d9fa288d8eef6139099a2e4cefd741200b3e075054d02d85a263e98"
-    url = "https://github.com/JuliaBinaryWrappers/UserNSSandbox_jll.jl/releases/download/UserNSSandbox-v2026.11.7/UserNSSandbox-build_log.v2026.11.7.powerpc64le-linux-gnu.tar.gz"
+    sha256 = "5057cd1c3c3f7f53c946d8fed2d24d7cab5c901b2bc47c643fae74b2854d41cb"
+    url = "https://github.com/JuliaBinaryWrappers/UserNSSandbox_jll.jl/releases/download/UserNSSandbox-v2026.12.0/UserNSSandbox-build_log.v2026.12.0.powerpc64le-linux-gnu.tar.gz"
 [[UserNSSandbox-build_log]]
 arch = "riscv64"
-git-tree-sha1 = "4bce0748a4eace9bc4a43c896cb3ed7561c530a8"
+git-tree-sha1 = "4b7909cabba0350b5e6cbedd285da84262a2c3c9"
 lazy = true
 libc = "glibc"
 os = "linux"
 
     [[UserNSSandbox-build_log.download]]
-    sha256 = "40d85779a9bf34a4bb6da4fe8359226e6bc6c6b4aa6b76e077ddbfa3a2996982"
-    url = "https://github.com/JuliaBinaryWrappers/UserNSSandbox_jll.jl/releases/download/UserNSSandbox-v2026.11.7/UserNSSandbox-build_log.v2026.11.7.riscv64-linux-gnu.tar.gz"
+    sha256 = "4ea8a9948229d1d818f306b15141456d948ba427587bc373bd59e06e95a515c4"
+    url = "https://github.com/JuliaBinaryWrappers/UserNSSandbox_jll.jl/releases/download/UserNSSandbox-v2026.12.0/UserNSSandbox-build_log.v2026.12.0.riscv64-linux-gnu.tar.gz"
 [[UserNSSandbox-build_log]]
 arch = "x86_64"
-git-tree-sha1 = "c06904c01f6d3164cf6403ddf1a8baddf0492bab"
+git-tree-sha1 = "00a4089c4830c0f7ed420ca4fb8f61028cc2cacd"
 lazy = true
 libc = "glibc"
 os = "linux"
 
     [[UserNSSandbox-build_log.download]]
-    sha256 = "9f6c0d827d3e93b8616115e58baec4707a1722a272e50189b8f90f5366dff6aa"
-    url = "https://github.com/JuliaBinaryWrappers/UserNSSandbox_jll.jl/releases/download/UserNSSandbox-v2026.11.7/UserNSSandbox-build_log.v2026.11.7.x86_64-linux-gnu.tar.gz"
+    sha256 = "8857bec3901133936dec53b60f4fac0db1701ab1ead7121b186a31fea98a8fd1"
+    url = "https://github.com/JuliaBinaryWrappers/UserNSSandbox_jll.jl/releases/download/UserNSSandbox-v2026.12.0/UserNSSandbox-build_log.v2026.12.0.x86_64-linux-gnu.tar.gz"
 [[UserNSSandbox-build_log]]
 arch = "x86_64"
-git-tree-sha1 = "6bb311e36b73553ea9a8aeaec18158510793ed39"
+git-tree-sha1 = "6e21763527792efeb1947fcae2e6e5f4f7e9c1a9"
 lazy = true
 libc = "musl"
 os = "linux"
 
     [[UserNSSandbox-build_log.download]]
-    sha256 = "6f72d4d5952baa96d910abf3945365c9cb7b16d21883f0fe9de3e5eab907f974"
-    url = "https://github.com/JuliaBinaryWrappers/UserNSSandbox_jll.jl/releases/download/UserNSSandbox-v2026.11.7/UserNSSandbox-build_log.v2026.11.7.x86_64-linux-musl.tar.gz"
+    sha256 = "e6d3c0077b7353ccbd11230759a58f4f974a15d601034605763ec9a584a91bc3"
+    url = "https://github.com/JuliaBinaryWrappers/UserNSSandbox_jll.jl/releases/download/UserNSSandbox-v2026.12.0/UserNSSandbox-build_log.v2026.12.0.x86_64-linux-musl.tar.gz"
 
 [[UserNSSandbox-extract_log]]
 arch = "aarch64"
-git-tree-sha1 = "fda273d030ea0e5efc264fed073b21e4970f270d"
+git-tree-sha1 = "d8ee71db97dc376017790cce349ce0fe30361e99"
 lazy = true
 libc = "glibc"
 os = "linux"
 
     [[UserNSSandbox-extract_log.download]]
-    sha256 = "2928a740ea54cd9979e05f34cec264972ae7c72b069f3425b78a998c2e9688b1"
-    url = "https://github.com/JuliaBinaryWrappers/UserNSSandbox_jll.jl/releases/download/UserNSSandbox-v2026.11.7/UserNSSandbox-extract_log.v2026.11.7.aarch64-linux-gnu.tar.gz"
+    sha256 = "1adb15cd963fd2c3c506a479f5a32967ce710eb08e80dbb83debeab989e9a675"
+    url = "https://github.com/JuliaBinaryWrappers/UserNSSandbox_jll.jl/releases/download/UserNSSandbox-v2026.12.0/UserNSSandbox-extract_log.v2026.12.0.aarch64-linux-gnu.tar.gz"
 [[UserNSSandbox-extract_log]]
 arch = "aarch64"
-git-tree-sha1 = "9f27aad7f3b8bf4980f65966fc19bd6e26be06f4"
+git-tree-sha1 = "b6daa292b404e96f7bd84aa9dd381f7b6b3b1271"
 lazy = true
 libc = "musl"
 os = "linux"
 
     [[UserNSSandbox-extract_log.download]]
-    sha256 = "d325bab8e5cd6865b29eef8022a6ac222b037c11dbdbf4e891baa93c9acc1769"
-    url = "https://github.com/JuliaBinaryWrappers/UserNSSandbox_jll.jl/releases/download/UserNSSandbox-v2026.11.7/UserNSSandbox-extract_log.v2026.11.7.aarch64-linux-musl.tar.gz"
+    sha256 = "d93402b9aa48062113465547c5809ea50bbc3d982b79e19b9db37a785244eda5"
+    url = "https://github.com/JuliaBinaryWrappers/UserNSSandbox_jll.jl/releases/download/UserNSSandbox-v2026.12.0/UserNSSandbox-extract_log.v2026.12.0.aarch64-linux-musl.tar.gz"
 [[UserNSSandbox-extract_log]]
 arch = "armv6l"
 call_abi = "eabihf"
-git-tree-sha1 = "d38f0a171897f56ef612d295f34ce94a9265ce91"
+git-tree-sha1 = "4b9e5091d81bf1bd1a33930355fff1da76e226a7"
 lazy = true
 libc = "glibc"
 os = "linux"
 
     [[UserNSSandbox-extract_log.download]]
-    sha256 = "8cdab0946f4064e6098568e56bd065dc1bf5cfd366210a0e66906b9ccc71183a"
-    url = "https://github.com/JuliaBinaryWrappers/UserNSSandbox_jll.jl/releases/download/UserNSSandbox-v2026.11.7/UserNSSandbox-extract_log.v2026.11.7.armv6l-linux-gnueabihf.tar.gz"
+    sha256 = "d89bfdbb5ed0c5c52791c29e0446e719d3ee9c05c04ea0d9ddab837b611196f4"
+    url = "https://github.com/JuliaBinaryWrappers/UserNSSandbox_jll.jl/releases/download/UserNSSandbox-v2026.12.0/UserNSSandbox-extract_log.v2026.12.0.armv6l-linux-gnueabihf.tar.gz"
 [[UserNSSandbox-extract_log]]
 arch = "armv6l"
 call_abi = "eabihf"
-git-tree-sha1 = "f0c4217349987e6f6206abefae4fbbf4f56f376f"
+git-tree-sha1 = "e08ed454efb83f2a3576425de7bc84a4de9dc046"
 lazy = true
 libc = "musl"
 os = "linux"
 
     [[UserNSSandbox-extract_log.download]]
-    sha256 = "164847ec6eb05918f79d3fe27d5acadcb9dde1f977a759a740486b4f5752e7d5"
-    url = "https://github.com/JuliaBinaryWrappers/UserNSSandbox_jll.jl/releases/download/UserNSSandbox-v2026.11.7/UserNSSandbox-extract_log.v2026.11.7.armv6l-linux-musleabihf.tar.gz"
+    sha256 = "27676be4cc87a993af523d0bc941d3f58f39455acebbfcf6c955e2570181a9b0"
+    url = "https://github.com/JuliaBinaryWrappers/UserNSSandbox_jll.jl/releases/download/UserNSSandbox-v2026.12.0/UserNSSandbox-extract_log.v2026.12.0.armv6l-linux-musleabihf.tar.gz"
 [[UserNSSandbox-extract_log]]
 arch = "armv7l"
 call_abi = "eabihf"
-git-tree-sha1 = "ebd5150c4af96e49a4ca9906b90c7f9f8c8eba1f"
+git-tree-sha1 = "3c6fc33d61bff6291f71686302aaad65ff06da12"
 lazy = true
 libc = "glibc"
 os = "linux"
 
     [[UserNSSandbox-extract_log.download]]
-    sha256 = "9115459bf35fac69ae78af658b5b52abd85718a2dc84fa82b5e61201be52641d"
-    url = "https://github.com/JuliaBinaryWrappers/UserNSSandbox_jll.jl/releases/download/UserNSSandbox-v2026.11.7/UserNSSandbox-extract_log.v2026.11.7.armv7l-linux-gnueabihf.tar.gz"
+    sha256 = "b34396508326896833723b226e11306424efbf97c6490267053b2f388c3544c9"
+    url = "https://github.com/JuliaBinaryWrappers/UserNSSandbox_jll.jl/releases/download/UserNSSandbox-v2026.12.0/UserNSSandbox-extract_log.v2026.12.0.armv7l-linux-gnueabihf.tar.gz"
 [[UserNSSandbox-extract_log]]
 arch = "armv7l"
 call_abi = "eabihf"
-git-tree-sha1 = "38bf9f1324ea0a528ff35c176b5d112680eb1b49"
+git-tree-sha1 = "4585afb0d20c06d7b4eb2e7bb6f833a0de6e4406"
 lazy = true
 libc = "musl"
 os = "linux"
 
     [[UserNSSandbox-extract_log.download]]
-    sha256 = "432dca05229d5ea139f44236c8a55c2adb3e4128e732d11444f080165ce70b1d"
-    url = "https://github.com/JuliaBinaryWrappers/UserNSSandbox_jll.jl/releases/download/UserNSSandbox-v2026.11.7/UserNSSandbox-extract_log.v2026.11.7.armv7l-linux-musleabihf.tar.gz"
+    sha256 = "2eaeb97ec214c32e95b8ffc5c908854dd59a18971ec91c7aeb0771aa2c277bb5"
+    url = "https://github.com/JuliaBinaryWrappers/UserNSSandbox_jll.jl/releases/download/UserNSSandbox-v2026.12.0/UserNSSandbox-extract_log.v2026.12.0.armv7l-linux-musleabihf.tar.gz"
 [[UserNSSandbox-extract_log]]
 arch = "i686"
-git-tree-sha1 = "5e8d06e0400d40f736636aa9d45af849e3b33afd"
+git-tree-sha1 = "0209a1e6c06f87f934ae9fd0f7dc6572bd857714"
 lazy = true
 libc = "glibc"
 os = "linux"
 
     [[UserNSSandbox-extract_log.download]]
-    sha256 = "17fc97301e447dead051e8b8374f8c9e577995d372632e72dcc095549a982fc4"
-    url = "https://github.com/JuliaBinaryWrappers/UserNSSandbox_jll.jl/releases/download/UserNSSandbox-v2026.11.7/UserNSSandbox-extract_log.v2026.11.7.i686-linux-gnu.tar.gz"
+    sha256 = "3625eeec788d7d877678edc397d2810f453f5a66a107a9fab5fb8e9949fc4de7"
+    url = "https://github.com/JuliaBinaryWrappers/UserNSSandbox_jll.jl/releases/download/UserNSSandbox-v2026.12.0/UserNSSandbox-extract_log.v2026.12.0.i686-linux-gnu.tar.gz"
 [[UserNSSandbox-extract_log]]
 arch = "i686"
-git-tree-sha1 = "16f1d3c193eb0e09a5bb0dd9f97e14ad38e66164"
+git-tree-sha1 = "ee48ac9f6db7d0013372fd548d5f10d357b20ba9"
 lazy = true
 libc = "musl"
 os = "linux"
 
     [[UserNSSandbox-extract_log.download]]
-    sha256 = "f04ac07c76193bcf70d95fe828df4a787826562a576cb6903babb7ab82ffab9f"
-    url = "https://github.com/JuliaBinaryWrappers/UserNSSandbox_jll.jl/releases/download/UserNSSandbox-v2026.11.7/UserNSSandbox-extract_log.v2026.11.7.i686-linux-musl.tar.gz"
+    sha256 = "ae96d826e55208e1ff7bb4d07a67041f7a1e1667c94ba9fd10fa4d594699b538"
+    url = "https://github.com/JuliaBinaryWrappers/UserNSSandbox_jll.jl/releases/download/UserNSSandbox-v2026.12.0/UserNSSandbox-extract_log.v2026.12.0.i686-linux-musl.tar.gz"
 [[UserNSSandbox-extract_log]]
 arch = "powerpc64le"
-git-tree-sha1 = "1f3107d99c8d18273123cbb8dbe58e602eaebe89"
+git-tree-sha1 = "5fcd618e7d152ad6027aedf32007f5b0570e63af"
 lazy = true
 libc = "glibc"
 os = "linux"
 
     [[UserNSSandbox-extract_log.download]]
-    sha256 = "b045e30e92c652005e75a4db2b6fd28977d6b2f677844c48dfd076b315a2acc0"
-    url = "https://github.com/JuliaBinaryWrappers/UserNSSandbox_jll.jl/releases/download/UserNSSandbox-v2026.11.7/UserNSSandbox-extract_log.v2026.11.7.powerpc64le-linux-gnu.tar.gz"
+    sha256 = "82be689456578c7d69a561f6511f50e58d732cac939d6fa894dd4f8dd3b1b601"
+    url = "https://github.com/JuliaBinaryWrappers/UserNSSandbox_jll.jl/releases/download/UserNSSandbox-v2026.12.0/UserNSSandbox-extract_log.v2026.12.0.powerpc64le-linux-gnu.tar.gz"
 [[UserNSSandbox-extract_log]]
 arch = "riscv64"
-git-tree-sha1 = "98adaf963533e578b4179613f1fac2c43d7aa989"
+git-tree-sha1 = "dbbcd060f6b9c83759145d0afabf84a457aec1c0"
 lazy = true
 libc = "glibc"
 os = "linux"
 
     [[UserNSSandbox-extract_log.download]]
-    sha256 = "5fc6bda27c3f90e4ff6f0b238aa81ce15aa4df24ff6d4ffe58375e920fffa2c2"
-    url = "https://github.com/JuliaBinaryWrappers/UserNSSandbox_jll.jl/releases/download/UserNSSandbox-v2026.11.7/UserNSSandbox-extract_log.v2026.11.7.riscv64-linux-gnu.tar.gz"
+    sha256 = "0d87b91bfc11791ef694286e674969341af606b8fcca06aff9ce4e39eb78d2f1"
+    url = "https://github.com/JuliaBinaryWrappers/UserNSSandbox_jll.jl/releases/download/UserNSSandbox-v2026.12.0/UserNSSandbox-extract_log.v2026.12.0.riscv64-linux-gnu.tar.gz"
 [[UserNSSandbox-extract_log]]
 arch = "x86_64"
-git-tree-sha1 = "957e1b6424e9f4e96e8e03c8b09f4477c81d2981"
+git-tree-sha1 = "130ae60451a2607e9aed8f4fecf0af60bbb8ca46"
 lazy = true
 libc = "glibc"
 os = "linux"
 
     [[UserNSSandbox-extract_log.download]]
-    sha256 = "4d9078e4681cd2a2e69879f9784ebb1296716223f4b8915918285215dd839f73"
-    url = "https://github.com/JuliaBinaryWrappers/UserNSSandbox_jll.jl/releases/download/UserNSSandbox-v2026.11.7/UserNSSandbox-extract_log.v2026.11.7.x86_64-linux-gnu.tar.gz"
+    sha256 = "dc4228e5bab9f689ce0b9f15ca517fbe5fcb0efdf59293aae682d207a8921010"
+    url = "https://github.com/JuliaBinaryWrappers/UserNSSandbox_jll.jl/releases/download/UserNSSandbox-v2026.12.0/UserNSSandbox-extract_log.v2026.12.0.x86_64-linux-gnu.tar.gz"
 [[UserNSSandbox-extract_log]]
 arch = "x86_64"
-git-tree-sha1 = "1102f1e0ae7e3dd8fa6d118752f27a5987e6d287"
+git-tree-sha1 = "c2d46d49b93a4828afe08e2b94ba92a24009325d"
 lazy = true
 libc = "musl"
 os = "linux"
 
     [[UserNSSandbox-extract_log.download]]
-    sha256 = "a34a2c1a921b244c5239c51fd4704bc7dd9bfd691a480e1f720779d3f8f2aea2"
-    url = "https://github.com/JuliaBinaryWrappers/UserNSSandbox_jll.jl/releases/download/UserNSSandbox-v2026.11.7/UserNSSandbox-extract_log.v2026.11.7.x86_64-linux-musl.tar.gz"
+    sha256 = "1a40ff9a2ae77e2da3ea589ad931437b6014791fa28948837b087e5871d3289b"
+    url = "https://github.com/JuliaBinaryWrappers/UserNSSandbox_jll.jl/releases/download/UserNSSandbox-v2026.12.0/UserNSSandbox-extract_log.v2026.12.0.x86_64-linux-musl.tar.gz"
